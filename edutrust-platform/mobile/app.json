@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "EduTrust",
+    "slug": "edutrust-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFBF5"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.edutrust.mobile"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FACC15"
+      },
+      "package": "com.edutrust.mobile"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "apiUrl": "http://10.102.204.167:8000",
+      "apiUrlHint": "For physical devices set EXPO_PUBLIC_API_URL=http://YOUR_LAN_IP:8000"
+    }
+  }
+}
